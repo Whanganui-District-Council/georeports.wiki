@@ -15,4 +15,4 @@ One or more Templates (QGIS QPT Layout Temlates) referenced by the config file d
 
 Third party PDF documents can be inserted at any point either as defined pages, page ranges or an entire PDF document.
 
-![Application Flow](../georeports_application_flow.png)
+![Application Flow](../blob/main/georeports_application_flow.png)
