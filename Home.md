@@ -11,8 +11,8 @@ Examples of subject matter suitable for a GeoReports config file:
 
 Each page can contain combinations of maps and/or data derived from local data sources or via web services.
 
-One or more Templates (QGIS QPT Layout Temlates) referenced by the config file define the page layouts required throughout the PDF Report.
+One or more Templates (QGIS QPT Layout Templates) referenced by the config file define the page layouts required throughout the PDF Report.
 
 Third party PDF documents can be inserted at any point either as defined pages, page ranges or an entire PDF document.
 
-![Application Flow](/blob/main/georeports_application_flow.png)
+![Application Flow](https://github.com/Whanganui-District-Council/georeports/blob/main/georeports_application_flow.png)
